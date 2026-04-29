@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 80px;
+        }
+
+        section {
+            padding-top: 80px;
+        }
+
+        .inicio {
+            padding-top: 100px;
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.2/css/all.min.css"
+        integrity="sha512-1sCRPdkRXhBV2PBLUdRb4tMg1w2YPf37qatUFeS7zlBy7jJI8Lf4VHwWfZZfpXtYSLy85pkm9GaYVYMfw5BC1A=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+
+<body>
+    <!-- MENU ENCABEZADO -->
+    <div class="contenedor-header">
+        <header>
+            <div class="logo">
+                <a href="#">Dulce</a>
+            </div>
+            <nav id="nav">
+                <ul>
+                    <li><a href="#inicio" onclick="seleccionar()">INICIO</a></li>
+                    <li><a href="#sobremi" onclick="seleccionar()">SOBRE MI</a></li>
+                    <li><a href="#skills" onclick="seleccionar()">SKILLS</a></li>
+                    <li><a href="#curriculum" onclick="seleccionar()">CURRICULUM</a></li>
+                    <li><a href="#portfolio" onclick="seleccionar()">PORTFOLIO</a></li>
+                    <li><a href="#contacto" onclick="seleccionar()">CONTACTO</a></li>
+                </ul>
+            </nav>
+            <div class="nav-responsive" onclick="mostrarOcultarMenu()">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </header>
+    </div>
+</body>
+    <!-- SECCION INICIO -->
+    <section id="inicio" class="inicio">
+        <div class="contenido-banner">
+            <div class="contenedor-img">
+                <img src="imagenes/bello.png" alt="">
+            </div>
+            <h1>Dulce Maria</h1>
+            <h2>Licenciada en Informatica Administrativa</h2>
+            <div class="redes">
+                <a href="https://wa.me/524811234567" target="_blank">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+                <a href="https://facebook.com/" target="_blank">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+                <a href="mailto:dulcemariacruzhernandez64@gmail.com">
+                    <i class="fa-solid fa-envelope"></i>
+                </a>
+                <a href="tel:4811234567">
+                    <i class="fa-solid fa-phone"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCION SOBRE MI -->
+    <section id="sobremi" class="sobremi">
+        <div class="contenido-seccion">
+            <h2>Sobre Mí</h2>
+            <p><span>Hola, Soy Dulce Maria.</span> Me especializo en el uso de la tecnología para optimizar procesos
+                administrativos y desarrollar soluciones digitales funcionales. Cuento con conocimientos en desarrollo
+                web, programación y diseño, utilizando herramientas como HTML, CSS, Python y Visual Studio Code.
+                Me caracterizo por ser una persona responsable, organizada y comprometida con la calidad de mi trabajo.
+                Tengo la capacidad de adaptarme a distintos proyectos y de aportar soluciones eficientes mediante el uso
+                de herramientas tecnológicas.
+            </p>
+            <div class="fila">
+                <!-- datos personales -->
+                <div class="col">
+                    <h3>Datos Personales</h3>
+                    <ul>
+                        <li>
+                            <strong>Cumpleaños</strong>
+                            10-10-2001
+                        </li>
+                        <li>
+                            <strong>Teléfono</strong>
+                            2555 5454545
+                        </li>
+                        <li>
+                            <strong>Email</strong>
+                            dulecemariacruzhernadez64@gmail.com
+                        </li>
+                        <li>
+                            <strong>Dirección</strong>
+                            tancoltze tancanhuitz san luis potosi
+                    </ul>
+                </div>
+
+                               <!-- intereses -->
+                <div class="col">
+                    <h3>Intereses</h3>
+                    <div class="contenedor-intereses">
+                        <div class="interes">
+                        <i class="fa-solid fa-laptop-code"></i>
+                        <span>PROGRAMAR</span>
+                    </div>
+
+                    <div class="interes">
+                        <i class="fa-solid fa-palette"></i>
+                        <span>DISEÑO</span>
+                    </div>
+
+                    <div class="interes">
+                        <i class="fa-solid fa-headphones"></i>
+                        <span>MÚSICA</span>
+                    </div>
+
+                    <div class="interes">
+                        <i class="fa-solid fa-camera"></i>
+                        <span>FOTOS</span>
+                    </div>
+
+                    <div class="interes">
+                        <i class="fa-solid fa-plane"></i>
+                        <span>VIAJAR</span>
+                    </div>
+
+                    <div class="interes">
+                        <i class="fa-solid fa-book"></i>
+                        <span>LECTURA</span>
+                    </div>
+
+                    <div class="interes">
+                        <i class="fa-solid fa-brain"></i>
+                        <span>APRENDER</span>
+                    </div>
+
+                    <div class="interes">
+                        <i class="fa-solid fa-mobile-screen"></i>
+                        <span>TECNOLOGÍA</span>
+                    </div>
+
+                        
+                    </div>
+                </div>
+            </div>
+            <button>
+                Descargar CV <i class="fa-solid fa-download"></i>
+                <span class="overlay"></span>
+            </button>
+        </div>
+    </section>
+
+
+   <!-- SECCION SKILLS -->
+<section class="skills" id="skills">
+    <div class="contenido-seccion">
+        <h2>Skills</h2>
+
+        <div class="fila">
+
+            <!-- TECHNICAL SKILLS -->
+            <div class="col">
+                <h3>Technical Skills</h3>
+
+                <div class="skill">
+                    <span>HTML & CSS</span>
+                    <div class="barra-skill">
+                        <div class="progreso htmlcss">
+                            <span>90%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill">
+                    <span>JavaScript</span>
+                    <div class="barra-skill">
+                        <div class="progreso javascript">
+                            <span>70%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill">
+                    <span>Diseño de Logos (Photoshop)</span>
+                    <div class="barra-skill">
+                        <div class="progreso photoshop">
+                            <span>85%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill">
+                    <span>WordPress</span>
+                    <div class="barra-skill">
+                        <div class="progreso wordpress">
+                            <span>75%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill">
+                    <span>Visual Studio Code</span>
+                    <div class="barra-skill">
+                        <div class="progreso visualstudio">
+                            <span>95%</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- PROFESSIONAL SKILLS -->
+            <div class="col">
+                <h3>Professional Skills</h3>
+
+                <div class="skill">
+                    <span>Comunicación</span>
+                    <div class="barra-skill">
+                        <div class="progreso comunicacion">
+                            <span>80%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill">
+                    <span>Trabajo en Equipo</span>
+                    <div class="barra-skill">
+                        <div class="progreso trabajo">
+                            <span>85%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill">
+                    <span>Creatividad</span>
+                    <div class="barra-skill">
+                        <div class="progreso creatividad">
+                            <span>95%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill">
+                    <span>Responsabilidad</span>
+                    <div class="barra-skill">
+                        <div class="progreso dedicacion">
+                            <span>100%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill">
+                    <span>Aprendizaje Rápido</span>
+                    <div class="barra-skill">
+                        <div class="progreso aprendizaje">
+                            <span>99%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+   <!-- SECCION CURRICULUM -->
+<section id="curriculum" class="curriculum">
+    <div class="contenido-seccion">
+        <h2>Curriculum</h2>
+
+        <!-- EDUCACION -->
+        <h3 class="titulo-seccion">Educación</h3>
+        <div class="fila">
+
+            <div class="item izq">
+                <h4>Preescolar</h4>
+                <span class="casa">Benito Juárez</span>
+                <span class="fecha">2005 - 2008</span>
+                <p>Inicio de mi formación académica, donde desarrollé habilidades básicas.</p>
+            </div>
+
+            <div class="item der">
+                <h4>Educación Primaria</h4>
+                <span class="casa">Escuela Primaria Rural “18 de marzo”</span>
+                <span class="fecha">2008 - 2014</span>
+                <p>Adquirí conocimientos fundamentales en distintas áreas académicas.</p>
+            </div>
+
+            <div class="item izq">
+                <h4>Educación Secundaria</h4>
+                <span class="casa">Secundaria General “Lorenzo Asterio Echavarría”</span>
+                <span class="fecha">2014 - 2017</span>
+                <p>Fortalecí habilidades académicas y tecnológicas.</p>
+            </div>
+
+            <div class="item der">
+                <h4>Bachillerato</h4>
+                <span class="casa">COBACH</span>
+                <span class="fecha">2017 - 2020</span>
+                <p>Capacitación en informática durante 2 años.</p>
+            </div>
+
+            <div class="item izq">
+                <h4>Licenciatura en Informática Administrativa</h4>
+                <span class="casa">Universidad Intercultural de San Luis Potosí</span>
+                <span class="fecha">2022 - 2026</span>
+                <p>Formación en tecnología y administración.</p>
+            </div>
+
+        </div>
+
+        <!-- EXPERIENCIA -->
+        <h3 class="titulo-seccion">Experiencia</h3>
+        <div class="fila">
+
+            <div class="item izq">
+                <h4>Proyectos académicos en informática</h4>
+                <span class="casa">Formación escolar</span>
+                <span class="fecha">2023 - Actualidad</span>
+                <p>Desarrollo de proyectos tecnológicos escolares.</p>
+            </div>
+
+            <div class="item der">
+                <h4>Capacitación tecnológica</h4>
+                <span class="casa">Cursos y talleres</span>
+                <span class="fecha">2023 - Actualidad</span>
+                <p>Participación en talleres y capacitaciones.</p>
+            </div>
+
+            <div class="item izq">
+                <h4>Robótica y tecnología</h4>
+                <span class="casa">Actividades académicas</span>
+                <span class="fecha">2023 - Actualidad</span>
+                <p>Desarrollo de habilidades en resolución de problemas.</p>
+            </div>
+
+        </div>
+
+    </div>
+    </section>
+    <section id="portfolio" class="portfolio">
+        <div class="contenido-seccion">
+            <h2>PORTFOLIO</h2>
+
+            <div class="galeria">
+
+                <div class="proyecto">
+                    <img src="imagenes/past.png" alt="">
+                    <div class="overlay">
+                        <h3>Pastelería Web</h3>
+                        <p>Diseño</p>
+                    </div>
+                </div>
+
+                <div class="proyecto">
+                    <img src="imagenes/pag.png" alt="">
+                    <div class="overlay">
+                        <h3>Página Web</h3>
+                        <p>Desarrollo</p>
+                    </div>
+                </div>
+
+                <div class="proyecto">
+                    <img src="imagenes/cafe.jpg" alt="">
+                    <div class="overlay">
+                        <h3>Cafetería</h3>
+                        <p>Diseño</p>
+                    </div>
+                </div>
+
+                <div class="proyecto">
+                    <img src="imagenes/pizza.jpg" alt="">
+                    <div class="overlay">
+                        <h3>Restaurante</h3>
+                        <p>Diseño</p>
+                    </div>
+                </div>
+
+                <div class="proyecto">
+                    <img src="imagenes/logos.jpg" alt="">
+                    <div class="overlay">
+                        <h3>Logotipos</h3>
+                        <p>Branding</p>
+                    </div>
+                </div>
+
+                <div class="proyecto">
+                    <img src="imagenes/robot.jpg" alt="">
+                    <div class="overlay">
+                        <h3>Robótica</h3>
+                        <p>Tecnología</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- SECCION CONTACTO -->
+    <section id="contacto" class="contacto">
+        <div class="contenido-seccion">
+            <h2>CONTACTO</h2>
+            <div class="fila">
+                <!-- Formulario -->
+                <div class="col">
+                    <input type="text" placeholder="Tú Nombre">
+                    <input type="text" placeholder="Número telefónico">
+                    <input type="text" placeholder="Dirección de correo">
+                    <input type="text" placeholder="Tema">
+                    <textarea name="" id="" cols="30" rows="10" placeholder="Mensaje"></textarea>
+                    <button>
+                        Enviar Mensaje<i class="fa-solid fa-paper-plane"></i>
+                        <span class="overlay"></span>
+                    </button>
+                </div>
+
+   <!-- Mapa -->
+<div class="mapa-container">
+
+    <div class="mapa-google">
+        <iframe 
+            src="https://www.google.com/maps?q=Tancoltze,Tancanhuitz,San%20Luis%20Potosí&output=embed"
+            loading="lazy">
+        </iframe>
+    </div>
+
+    <div class="info">
+        <ul>
+            <li><i class="fa-solid fa-location-dot"></i> Tancoltze, Tancanhuitz, San Luis Potosí</li>
+            <li><i class="fa-solid fa-mobile-screen"></i> 899-838-97-86</li>
+            <li><i class="fa-solid fa-envelope"></i> dulcemariacruzhernandez64@gmail.com</li>
+        </ul>
+    </div>
+
+</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- footer -->
+    <footer>
+        <a href="#inicio" class="arriba">
+            <i class="fa-solid fa-angles-up"></i>
+        </a>
+        <div class="redes">
+            <a href="https://wa.me/524811234567" target="_blank">
+                <i class="fa-brands fa-whatsapp"></i>
+            </a>
+            <a href="https://facebook.com/" target="_blank">
+                <i class="fa-brands fa-facebook-f"></i>
+            </a>
+            <a href="mailto:dulcemariacruzhernandez64@gmail.com">
+                <i class="fa-solid fa-envelope"></i>
+            </a>
+            <a href="tel:4811234567">
+                <i class="fa-solid fa-phone"></i>
+            </a>
+    </footer>
+
+    <script src="script.js"></script><script>
+
+</script>
+</body>
+
+    <script>
+    window.addEventListener("scroll", function(){
+        const header = document.querySelector(".contenedor-header");
+
+        if(window.scrollY > 50){
+            header.classList.add("scrolled");
+        } else {
+            header.classList.remove("scrolled");
+        }
+    });
+    </script>
+</html>
